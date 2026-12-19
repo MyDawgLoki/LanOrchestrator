@@ -1,0 +1,16 @@
+[package]
+name = "lanorch"
+version = "0.3.0"
+edition = "2021"
+description = "Cross-device LAN orchestrator: MAC-keyed device discovery, identity labeling, policy-enforced control (Milestone 1)"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+codegen-units = 1

@@ -1,0 +1,9 @@
+/target
+devices.json
+devices.json.tmp
+*.token
+.env
+alerts.json
+alerts.json.tmp
+drop/
+*.exe
